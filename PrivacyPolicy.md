@@ -22,27 +22,35 @@ Only aggregated, anonymized data is periodically transmitted to external service
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 · 
 [Google Play Services](https://www.google.com/policies/privacy/)
+
 · 
 · 
 [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
+
 · 
 · 
 [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+
 · 
 · 
 [Facebook](https://www.facebook.com/about/privacy/update/printable)
+
 · 
 · 
 [Unity](https://unity3d.com/legal/privacy-policy)
+
 · 
 · 
 [AppLovin](https://www.applovin.com/privacy/)
+
 · 
 · 
 [Vungle](https://vungle.com/privacy/)
+
 · 
 · 
 [Adjust](https://www.adjust.com/terms/privacy-policy)
+
 · 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 · 
